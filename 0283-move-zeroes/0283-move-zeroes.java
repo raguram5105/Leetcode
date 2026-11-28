@@ -1,11 +1,11 @@
 class Solution {
-    public void moveZeroes(int[] a) {
+    public void moveZeroes(int[] nums) {
         int j=0;
-        for(int i=0;i<a.length;i++){
-            if(a[i]!=0){
-                int t=a[j];
-                a[j]=a[i];
-                a[i]=t;
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]!=0){
+                int t=nums[i];
+                nums[i]=nums[j];
+                nums[j]=t;
                 j++;
             }
         }
