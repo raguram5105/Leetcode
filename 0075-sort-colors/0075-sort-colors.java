@@ -11,7 +11,7 @@ class Solution {
             }
         }
         int h=n-1;
-        for(int i=n-1;i>j;i++){
+        for(int i=n-1;i>=j;i--){
             if(nums[i]==2){
                 int t=nums[i];
                 nums[i]=nums[h];
